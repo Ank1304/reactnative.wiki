@@ -6,8 +6,7 @@
 
 2. Click on `Add New integration` button to display the New Integration page.
 
-   ![Step 2](./images/integrations/2.png)
-
+   ![](https://github.com/troublediehard/magento-react-native/wiki/images/integrations/2.png)
 3. Enter a unique name for the integration in the Name field. Then enter your admin password in the Your Password field.
 
    ![Step 3](./images/integrations/3.png)
