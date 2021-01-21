@@ -2,7 +2,7 @@
 
 1. *goto* System > integrations
 
-   ![Step 1](./images/integrations/1.png)
+  ![](https://github.com/troublediehard/magento-react-native/wiki/images/integrations/1.png)
 
 2. Click on `Add New integration` button to display the New Integration page.
 
